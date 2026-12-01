@@ -1,7 +1,7 @@
 /**
  * 站点内容全部来自公开信息：
  * GitHub 用户 @Hikari16665（https://github.com/Hikari16665）
- * 位置：中国 · 辽宁 · 大连
+ * 位置：中国 · 四川 · 绵阳
  */
 
 export const profile = {
@@ -11,10 +11,10 @@ export const profile = {
   tagline: "LIVE WITH QUESTIONING EVERYTHING",
   bio: "此等毫无意义之事啊，诚然",
   role: ["插件模组开发", "全栈工具"],
-  location: "“辽宁-大连”",
-  city: "大连",
+  location: "“四川-绵阳”",
+  city: "绵阳",
   timeZone: "Asia/Shanghai",
-  coords: "38.91°N / 121.61°E",
+  coords: "31.47°N / 104.68°E",
   joined: 2023,
   repos: 34,
   github: "https://github.com/Hikari16665",

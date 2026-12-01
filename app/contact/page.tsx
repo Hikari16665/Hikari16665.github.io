@@ -33,7 +33,7 @@ export default function ContactPage() {
           </div>
 
           <div className="ticket-time">
-            <p className="eyebrow">大连 · 本地时间</p>
+            <p className="eyebrow">绵阳 · 本地时间</p>
             <LocalClock timeZone={profile.timeZone} />
             <p>
               通常两天内回消息。

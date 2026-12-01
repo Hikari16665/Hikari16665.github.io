@@ -64,7 +64,7 @@ app/
   page.tsx          首页：名字 + 一句话 + 印象图案
   about/page.tsx    关于：自述 + 头像 + 三条事实
   work/page.tsx     作品：筛选 + 封面网格
-  contact/page.tsx  联系：邮箱 CTA + 复制 + 大连时间
+  contact/page.tsx  联系：邮箱 CTA + 复制 + 绵阳时间
   not-found.tsx     404
   globals.css       设计 token、背景、图案、动画
 
@@ -79,7 +79,7 @@ components/
   site-footer.tsx   版权 + 图标 + 声音开关
   work-section.tsx  作品网格（客户端筛选）
   portrait.tsx      头像框
-  local-clock.tsx   大连时间
+  local-clock.tsx   绵阳时间
   copy-button.tsx   复制邮箱
   sound-toggle.tsx  播放 / 暂停
   route-reset.tsx   切页归零滚动

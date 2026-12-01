@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     template: "MAGICAL VERY MAGICAL WORLD!",
   },
   description:
-    "Hikari（Nyankolunii）—— 住在大连的服务端插件开发者。Minecraft 插件、桌面工具与网页。",
-  keywords: ["Hikari", "Nyankolunii", "Minecraft 插件", "Slimefun", "大连", "开发者"],
+    "Hikari（Nyankolunii）—— 住在绵阳的服务端插件开发者。Minecraft 插件、桌面工具与网页。",
+  keywords: ["Hikari", "Nyankolunii", "Minecraft 插件", "Slimefun", "绵阳", "开发者"],
   authors: [{ name: "Nyankolunii", url: "https://github.com/Hikari16665" }],
   openGraph: {
     type: "website",

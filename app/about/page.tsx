@@ -36,7 +36,7 @@ export default function AboutPage() {
         <dl className="fact-row band-top rise" style={{ animationDelay: "200ms" }}>
             <div>
               <dt>现居</dt>
-              <dd>大连，UTC+8</dd>
+              <dd>绵阳，UTC+8</dd>
             </div>
             <div>
               <dt>在写</dt>
